@@ -255,3 +255,120 @@
     height: 220px;
   }
 }
+
+/* EVENTS — улучшенная читаемость на компьютерах */
+@media (min-width: 1200px) {
+  body {
+    font-size: 18px;
+    line-height: 1.65;
+  }
+
+  .site-header {
+    height: 86px;
+  }
+
+  .wordmark {
+    font-size: 36px;
+  }
+
+  .main-nav a {
+    font-size: 12px;
+  }
+
+  .section-wrap {
+    padding-left: 6vw;
+    padding-right: 6vw;
+  }
+
+  .hero {
+    min-height: 560px;
+    gap: 40px;
+  }
+
+  .hero-brand {
+    font-size: clamp(110px, 8vw, 145px);
+  }
+
+  .hero h1 {
+    font-size: 46px;
+  }
+
+  .anniversary {
+    font-size: 21px;
+  }
+
+  .hero-statement {
+    font-size: 44px;
+    max-width: 800px;
+  }
+
+  .team-experience {
+    font-size: 19px;
+  }
+
+  .hero-fields {
+    font-size: 12px;
+  }
+
+  .about,
+  .what,
+  .experience {
+    padding-top: 45px;
+    padding-bottom: 50px;
+  }
+
+  .section-heading h2 {
+    font-size: 38px;
+  }
+
+  .about-columns {
+    max-width: none;
+    gap: 65px;
+  }
+
+  .about-columns p,
+  .service p,
+  .intro-copy p,
+  .direction-copy p {
+    font-size: 19px;
+    line-height: 1.6;
+  }
+
+  .service h3 {
+    font-size: 28px;
+  }
+
+  .project-card {
+    flex-basis: 30%;
+  }
+
+  .project-image {
+    height: 340px;
+  }
+
+  .project-card h3 {
+    font-size: 26px;
+  }
+
+  .direction-card,
+  .direction-art {
+    min-height: 280px;
+  }
+
+  .direction-copy h2 {
+    font-size: 34px;
+  }
+
+  .footer-invite p,
+  .footer-contacts {
+    font-size: 17px;
+  }
+
+  .modal-text h2 {
+    font-size: 42px;
+  }
+
+  .modal-text p {
+    font-size: 19px;
+  }
+}
