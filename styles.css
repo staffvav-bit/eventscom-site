@@ -234,7 +234,6 @@
     font-size: 19px;
   }
 }
-
 /* Средние экраны: не даём элементам тесниться */
 @media (min-width: 681px) and (max-width: 1199px) {
   body {
@@ -255,7 +254,6 @@
     height: 220px;
   }
 }
-
 /* EVENTS — улучшенная читаемость на компьютерах */
 @media (min-width: 1200px) {
   body {
