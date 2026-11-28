@@ -372,3 +372,45 @@
     font-size: 19px;
   }
 }
+
+/* EVENTS — дополнительное увеличение читаемости */
+@media (min-width: 1200px) {
+  body {
+    font-size: 20px;
+    line-height: 1.75;
+  }
+
+  .main-nav a {
+    font-size: 13px;
+  }
+
+  .section-heading h2 {
+    font-size: 40px;
+  }
+
+  .about-columns p,
+  .service p,
+  .intro-copy p,
+  .direction-copy p {
+    font-size: 21px;
+    line-height: 1.7;
+  }
+
+  .service h3 {
+    font-size: 29px;
+  }
+
+  .project-card h3 {
+    font-size: 28px;
+  }
+
+  .footer-invite p,
+  .footer-contacts {
+    font-size: 19px;
+  }
+
+  .modal-text p {
+    font-size: 21px;
+    line-height: 1.7;
+  }
+}
