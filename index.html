@@ -1,15 +1,94 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EVENTS — События и коммуникации</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EVENTS. События и коммуникации. Создаём и реализуем культурные, исторические и общественные проекты.">
+  <title>EVENTS. События и коммуникации</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>EVENTS.</h1>
-  <h2>События и коммуникации</h2>
-  <p>Традиция длиной в четверть века</p>
-  <p>Наш новый сайт готовится к открытию.</p>
+  <header class="site-header">
+    <a class="wordmark" href="#top">EVENTS.</a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#about">Об агентстве</a><a href="#experience">Наш опыт</a>
+      <a href="publishing.html">Издательские проекты</a><a href="personal.html">Персональные проекты</a><a href="#contacts">Контакты</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-rule"></div>
+      <div class="hero-copy">
+        <p class="hero-brand">EVENTS.</p>
+        <h1>События и коммуникации</h1>
+        <p class="anniversary">Традиция длиной в четверть века</p>
+        <p class="hero-statement">Создаём и реализуем<br>культурные, исторические<br>и общественные проекты.</p>
+        <p class="team-experience">30 лет профессионального опыта команды</p>
+      </div>
+      <aside class="hero-fields" aria-label="Сферы проектов">
+        <span>Культура</span><span>История</span><span>Литература</span><span>Театр</span><span>Благотворительность</span>
+      </aside>
+      <div class="hero-mark">E</div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="section-heading"><h2>Об агентстве</h2><span></span></div>
+      <div class="about-columns">
+        <p>EVENTS ведёт свою историю с 2002 года. Агентство создало и реализовало масштабные общественно значимые проекты: всероссийские и международные программы, литературные премии, конкурсы, благотворительные, издательские и общественные инициативы.</p>
+        <p>Сегодня EVENTS работает по проектной модели: ведущие специалисты агентства непосредственно руководят проектами и отвечают за их реализацию на всех этапах, формируя под конкретные задачи профессиональные команды из профильных экспертов, творческих коллективов и партнёрских организаций.</p>
+      </div>
+    </section>
+
+    <section class="what section-wrap">
+      <div class="section-heading"><h2>Что мы делаем</h2><span></span></div>
+      <div class="services-grid">
+        <article class="service"><div class="service-symbol">✳</div><h3>От идеи к проекту</h3><p>Разрабатываем концепции культурных, исторических и общественных проектов, определяем их содержание, формат и стратегию реализации.</p></article>
+        <article class="service"><div class="service-symbol">◇</div><h3>Формирование команд и партнёрств</h3><p>Привлекаем ведущих специалистов, творческие коллективы и профильные организации, объединяя профессиональные ресурсы для решения задач каждого проекта.</p></article>
+        <article class="service"><div class="service-symbol">⚙</div><h3>Организация и управление</h3><p>Обеспечиваем организацию, координацию и управление проектами на всех этапах — от подготовки до практической реализации.</p></article>
+      </div>
+    </section>
+
+    <section class="experience section-wrap" id="experience">
+      <div class="experience-intro">
+        <div><div class="section-heading"><h2>Наш опыт</h2><span></span></div></div>
+        <div class="intro-copy"><p>Мы часто работаем под именем заказчика, помогая воплощать его идеи и замыслы. Публичное авторство и признание принадлежат ему.</p><p>Поэтому здесь мы представляем избранные проекты прошлых лет, отражающие опыт и профессиональные возможности агентства.</p></div>
+      </div>
+      <div class="carousel-shell">
+        <button class="carousel-arrow prev" aria-label="Предыдущий проект">‹</button>
+        <div class="carousel-viewport"><div class="carousel-track" id="projectTrack"></div></div>
+        <button class="carousel-arrow next" aria-label="Следующий проект">›</button>
+      </div>
+      <div class="carousel-dots" id="carouselDots" aria-label="Выбор проекта"></div>
+    </section>
+
+    <section class="directions">
+      <a class="direction-card publishing" href="publishing.html">
+        <div class="direction-art art-books"><span>ИЗДАНИЯ<br>И КНИГИ</span></div>
+        <div class="direction-copy"><h2>Издательские проекты</h2><p>Помогаем воплотить авторский замысел в книгу и сделать её выход значимым событием культурной и общественной жизни.</p><span class="more">Узнать больше&nbsp; →</span></div>
+      </a>
+      <a class="direction-card personal" href="personal.html">
+        <div class="direction-art art-city"><span>КУЛЬТУРА<br>И НАСЛЕДИЕ</span></div>
+        <div class="direction-copy"><h2>Персональные проекты</h2><p>Помогаем воплотить личные идеи и ценности в проекты, которые станут важной частью жизни общества.</p><span class="more">Узнать больше&nbsp; →</span></div>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap" id="contacts">
+    <a class="footer-logo" href="#top">EVENTS.</a>
+    <div class="footer-invite"><p>Мы готовы к участию в новых культурных, исторических и общественных проектах, к сотрудничеству с государственными и общественными организациями, фондами, учреждениями культуры и профессиональными партнёрами.</p><p>Будем рады обсудить ваши идеи и возможности их реализации.</p></div>
+    <div class="footer-contacts"><span>Москва</span><span><a href="tel:+74992653337">+7 (499) 265-33-37</a><br><a href="tel:+74959706214">+7 (495) 970-6214</a></span><a href="mailto:info@eventscom.ru">info@eventscom.ru</a></div>
+  </footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" aria-label="Закрыть карточку" data-close>×</button>
+      <div class="modal-gallery" id="modalGallery"></div>
+      <div class="modal-text"><p class="eyebrow">АРХИВ ПРОЕКТОВ</p><h2 id="modalTitle"></h2><div id="modalDescription"></div></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
 </body>
 </html>
