@@ -264,3 +264,7 @@
   object-fit: cover;
   object-position: center;
 }
+/* Отступ при переходе к разделу из меню */
+.about {
+  scroll-margin-top: 100px;
+}
