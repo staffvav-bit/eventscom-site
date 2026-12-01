@@ -244,3 +244,18 @@
   object-fit: cover;
   object-position: 50% 50%;transform: scale(1.7);
 }
+/* Изображение в блоке «Персональные проекты» */
+.direction-art.art-city {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+}
+
+.direction-art.art-city img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
