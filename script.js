@@ -215,4 +215,22 @@ modal.querySelectorAll('[data-close]').forEach(element =>
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape') closeModal();
 });
+window.addEventListener('load', () => {
+  const hash = window.location.hash;
 
+  if (hash === '#about' || hash === '#experience') {
+    const target = document.querySelector(hash);
+
+    if (target) {
+      setTimeout(() => {
+        const header = document.querySelector('.site-header');
+        const offset = header.offsetHeight + (hash === '#experience' ? 60 : 0);
+
+        window.scrollTo({
+          top: target.getBoundingClientRect().top + window.scrollY - offset,
+          behavior: 'auto'
+        });
+      }, 100);
+    }
+  }
+});
