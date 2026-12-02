@@ -269,3 +269,7 @@
 #contacts {
   scroll-margin-top: 130px;
 }
+main img {
+  max-width: 100%;
+  height: auto;
+}
