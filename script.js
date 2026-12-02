@@ -1,4 +1,18 @@
+const toggle = document.querySelector('.menu-toggle');
 
+if (toggle) {
+  toggle.addEventListener('click', () => {
+    const nav = document.querySelector('.main-nav');
+    const isOpen = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  document.querySelectorAll('.main-nav a').forEach(link =>
+    link.addEventListener('click', () =>
+      document.querySelector('.main-nav').classList.remove('open')
+    )
+  );
+}
 const projects = [
   {
     title: 'Всероссийская историко-литературная премия «Александр Невский»',
@@ -202,16 +216,3 @@ document.addEventListener('keydown', event => {
   if (event.key === 'Escape') closeModal();
 });
 
-const toggle = document.querySelector('.menu-toggle');
-
-toggle.addEventListener('click', () => {
-  const nav = document.querySelector('.main-nav');
-  const isOpen = nav.classList.toggle('open');
-  toggle.setAttribute('aria-expanded', String(isOpen));
-});
-
-document.querySelectorAll('.main-nav a').forEach(link =>
-  link.addEventListener('click', () =>
-    document.querySelector('.main-nav').classList.remove('open')
-  )
-);
