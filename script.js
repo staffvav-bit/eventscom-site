@@ -63,11 +63,11 @@ const projects = [
   {
     title: 'Поэтические места России',
     short: 'Поэтические места России',
-    carousel: 'assets/projects/poetic_travelogue/02.png',
+   carousel: 'assets/projects/projects/poetic_travelogue/02.png',
 photos: [
-  'assets/projects/poetic_travelogue/01.png',
-  'assets/projects/poetic_travelogue/02.png',
-  'assets/projects/poetic_travelogue/03.png'
+  'assets/projects/projects/poetic_travelogue/01.png',
+  'assets/projects/projects/poetic_travelogue/02.png',
+  'assets/projects/projects/poetic_travelogue/03.png'
 ],
     description: [
       '«Поэтические места России» — комплексный сетевой проект, объединяющий поэзию, историю и географию России. Одна из его составляющих — интернет-ресурс «Поэтические места России»: цифровая карта, на которой собраны произведения, биографии поэтов и места, связанные с их жизнью и стихами. Автор идеи и инициатор создания сайта — Сергей Дмитриев, главный редактор издательства «Вече», поэт и фотохудожник.',
