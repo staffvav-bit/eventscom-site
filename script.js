@@ -122,8 +122,8 @@ const dots = document.getElementById('carouselDots');
 let index = 0;
 
 function cardMarkup(project, projectIndex) {
-  const visual = project.carousel
-    ? `<div class="project-image"><img src="${project.carousel}" alt="${project.short}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>`
+const visual = project.carousel
+  ? `<div class="project-image"><img src="${project.carousel}" alt="${project.short}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain"></div>`
     : `<div class="project-image image-placeholder"><span>ФОТО ПРОЕКТА · ПОЗЖЕ</span></div>`;
 
   return `<button class="project-card" type="button" data-project="${projectIndex}" aria-label="Открыть проект: ${project.short}">${visual}<h3>${project.short}</h3></button>`;
