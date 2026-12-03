@@ -196,7 +196,7 @@ function openModal(projectIndex) {
 
   document.getElementById('modalGallery').innerHTML = project.photos.length
     ? project.photos.map((src, i) =>
-        `<div class="modal-photo"><img src="${src}" alt="${project.short} — фотография ${i + 1}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>`
+        `<div class="modal-photo"><img src="${src}" alt="${project.short} — фотография ${i + 1}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain"></div>`
       ).join('')
     : '<div class="modal-photo image-placeholder">ФОТО БУДЕТ ДОБАВЛЕНО</div><div class="modal-photo image-placeholder">ФОТО БУДЕТ ДОБАВЛЕНО</div><div class="modal-photo image-placeholder">ФОТО БУДЕТ ДОБАВЛЕНО</div>';
 
