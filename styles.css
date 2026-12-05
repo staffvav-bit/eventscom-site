@@ -72,8 +72,12 @@
     font-size: 580px;
   }
 
-  /* Основные разделы */
- padding-bottom: 52px;
+ /* Основные разделы */
+  .about,
+  .what,
+  .experience {
+    padding-top: 46px;
+    padding-bottom: 52px;
   }
 
   .section-heading {
