@@ -287,9 +287,4 @@ main img {
   height: auto;
   object-fit: contain;
 }
-/* Стрелки карусели скрываем только на телефонах */
-@media screen and (max-width: 767px) {
-  .carousel-shell .carousel-arrow {
-    display: none !important;
-  }
-}
+.carousel-arrow { display: none !important; }
