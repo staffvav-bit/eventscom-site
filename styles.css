@@ -288,8 +288,8 @@ main img {
   object-fit: contain;
 }
 /* Стрелки карусели скрываем только на телефонах */
-@media (max-width: 680px) {
-  .carousel-arrow {
-    display: none;
+@media screen and (max-width: 767px) {
+  .carousel-shell .carousel-arrow {
+    display: none !important;
   }
 }
