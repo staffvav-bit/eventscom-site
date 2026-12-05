@@ -160,6 +160,26 @@ function move(direction) {
   index = (index + direction + projects.length) % projects.length;
   setPosition();
 }
+let touchStartX = 0;
+let touchStartY = 0;
+
+const carouselViewport = document.querySelector('.carousel-viewport');
+
+carouselViewport.addEventListener('touchstart', event => {
+  const touch = event.touches[0];
+  touchStartX = touch.clientX;
+  touchStartY = touch.clientY;
+}, { passive: true });
+
+carouselViewport.addEventListener('touchend', event => {
+  const touch = event.changedTouches[0];
+  const deltaX = touch.clientX - touchStartX;
+  const deltaY = touch.clientY - touchStartY;
+
+  if (Math.abs(deltaX) > 45 && Math.abs(deltaX) > Math.abs(deltaY) * 1.2) {
+    move(deltaX < 0 ? 1 : -1);
+  }
+}, { passive: true });
 projects.forEach((project, i) => {
   const dot = document.createElement('button');
   dot.type = 'button';
