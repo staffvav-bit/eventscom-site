@@ -196,11 +196,6 @@ document.querySelector('.carousel-arrow.prev').addEventListener('click', () => m
 document.querySelector('.carousel-arrow.next').addEventListener('click', () => move(1));
 
 track.addEventListener('click', event => {
-  if (suppressClick) {
-    suppressClick = false;
-    return;
-  }
-
   const card = event.target.closest('[data-project]');
   if (card) openModal(Number(card.dataset.project));
 });
