@@ -287,9 +287,16 @@ main img {
   height: auto;
   object-fit: contain;
 }
-/* На телефонах стрелки скрыты, на планшетах и компьютерах видны */
-@media screen and (max-width: 767px), screen and (max-device-width: 767px) {
+/* Стрелки скрываем только на узких экранах телефонов */
+@media screen and (max-width: 767px) {
   .carousel-arrow {
     display: none !important;
+  }
+}
+
+/* На планшетах и компьютерах стрелки показываем */
+@media screen and (min-width: 768px) {
+  .carousel-arrow {
+    display: block !important;
   }
 }
