@@ -160,27 +160,10 @@ function move(direction) {
   index = (index + direction + projects.length) % projects.length;
   setPosition();
 }
- if (event.pointerType === 'mouse') return;
-  swipeStartX = event.clientX;
-  swipeStartY = event.clientY;
-});
-
-track.addEventListener('pointerup', event => {
-  if (event.pointerType === 'mouse') return;
-
-  const deltaX = event.clientX - swipeStartX;
-  const deltaY = event.clientY - swipeStartY;
-
-  if (Math.abs(deltaX) > 45 && Math.abs(deltaX) > Math.abs(deltaY) * 1.2) {
-    suppressClick = true;
-    move(deltaX < 0 ? 1 : -1);
-  }
-});
-
-track.addEventListener('pointercancel', () => {
-  swipeStartX = 0;
-  swipeStartY = 0;
-});
+function move(direction) {
+  index = (index + direction + projects.length) % projects.length;
+  setPosition();
+}
 projects.forEach((project, i) => {
   const dot = document.createElement('button');
   dot.type = 'button';
