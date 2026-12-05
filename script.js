@@ -160,10 +160,6 @@ function move(direction) {
   index = (index + direction + projects.length) % projects.length;
   setPosition();
 }
-function move(direction) {
-  index = (index + direction + projects.length) % projects.length;
-  setPosition();
-}
 projects.forEach((project, i) => {
   const dot = document.createElement('button');
   dot.type = 'button';
