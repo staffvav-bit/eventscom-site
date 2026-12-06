@@ -355,9 +355,10 @@ main img {
     line-height: 1.5;
   }
 }
-/* Размер изображений карусели на планшетах */
+/* Увеличение изображений карусели на планшетах */
 @media (min-width: 681px) and (max-width: 1199px) {
-  .project-image {
-    height: 205px;
+  #projectTrack .project-image {
+    height: 205px !important;
+    min-height: 205px;
   }
 }
