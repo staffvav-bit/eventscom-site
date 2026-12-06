@@ -295,19 +295,21 @@ main img {
     display: block !important;
   }
 }
-/* Увеличение текста в разделе Контакты */
-.site-footer .footer-invite p {
-  font-size: 18px;
-  line-height: 1.55;
-}
+/* Увеличение текста футера только на больших экранах */
+@media (min-width: 1200px) {
+  .site-footer .footer-invite p {
+    font-size: 18px;
+    line-height: 1.55;
+  }
 
-.site-footer .footer-contacts {
-  font-size: 19px;
-  line-height: 1.65;
-}
+  .site-footer .footer-contacts {
+    font-size: 19px;
+    line-height: 1.65;
+  }
 
-.site-footer .footer-logo {
-  font-size: 31px;
+  .site-footer .footer-logo {
+    font-size: 31px;
+  }
 }
 /* Вступление к проектам особого формата */
 .directions-intro {
