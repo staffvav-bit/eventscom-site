@@ -345,3 +345,13 @@ main img {
     line-height: 1.58;
   }
 }
+/* Единый размер описаний на планшетах и телефонах */
+@media (max-width: 1199px) {
+  .about-columns p,
+  .service p,
+  .intro-copy p,
+  .direction-copy p {
+    font-size: 18px !important;
+    line-height: 1.5;
+  }
+}
