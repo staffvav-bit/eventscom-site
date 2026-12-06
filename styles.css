@@ -309,3 +309,11 @@ main img {
 .site-footer .footer-logo {
   font-size: 31px;
 }
+/* Вступление к проектам особого формата */
+.directions-intro {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #35332f;
+}
