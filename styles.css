@@ -376,8 +376,4 @@ main img {
   width: 100% !important;
   object-fit: contain;
 }
-#projectTrack .project-image {
-  height: 320px !important;
-  min-height: 320px !important;
-  outline: 4px solid red !important;
-}
+
