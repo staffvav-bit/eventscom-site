@@ -362,3 +362,10 @@ main img {
     min-height: 205px;
   }
 }
+/* Карусель на планшетах в горизонтальной ориентации */
+@media (orientation: landscape) and (hover: none) and (pointer: coarse) {
+  #projectTrack .project-image {
+    height: 270px !important;
+    min-height: 270px;
+  }
+}
