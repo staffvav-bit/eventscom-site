@@ -376,4 +376,11 @@ main img {
   width: 100% !important;
   object-fit: contain;
 }
-
+/* Выравниваем высоту нижних карточек с каруселью на ПК */
+@media (min-width: 1200px) {
+  .direction-card,
+  .direction-art {
+    height: clamp(280px, 22vw, 390px);
+    min-height: clamp(280px, 22vw, 390px);
+  }
+}
