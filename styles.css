@@ -168,7 +168,7 @@
 
   .direction-card,
   .direction-art {
-    min-height: 270px;
+    min-height: clamp(280px, 22vw, 390px);
   }
 
   .direction-copy {
