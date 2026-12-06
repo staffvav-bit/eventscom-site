@@ -327,3 +327,21 @@ main img {
     line-height: 1.45;
   }
 }
+/* Единый размер описательных текстов */
+.about-columns p,
+.service p,
+.intro-copy p,
+.direction-copy p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+@media (min-width: 1200px) {
+  .about-columns p,
+  .service p,
+  .intro-copy p,
+  .direction-copy p {
+    font-size: 22px;
+    line-height: 1.58;
+  }
+}
