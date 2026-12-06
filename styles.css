@@ -369,3 +369,10 @@ main img {
     min-height: 270px;
   }
 }
+/* Фиксируем заполнение изображениями карусели */
+#projectTrack .project-image img {
+  height: 100% !important;
+  max-width: none !important;
+  width: 100% !important;
+  object-fit: contain;
+}
