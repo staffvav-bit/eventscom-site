@@ -384,66 +384,83 @@ main img {
     min-height: clamp(280px, 22vw, 390px);
   }
 }
-/* Новый футер EVENTS */
+/* EVENTS — финальная компоновка футера */
 
 .site-footer {
-  padding-top: 54px;
-  padding-bottom: 28px;
+  display: block !important;
+  padding-top: 42px;
+  padding-bottom: 35px;
+  background: #f7f4ee;
 }
 
-.footer-logo {
+.site-footer .footer-logo {
   display: inline-block;
-  margin-bottom: 34px;
-  text-decoration: none;
+  margin-bottom: 28px;
+  font-size: 31px;
 }
 
-.footer-main {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-  gap: 8%;
+.site-footer .footer-main {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  column-gap: clamp(40px, 5vw, 85px);
   align-items: start;
+  width: 100%;
   padding: 30px 0 34px;
   border-top: 1px solid rgba(166, 139, 91, 0.35);
   border-bottom: 1px solid rgba(166, 139, 91, 0.35);
 }
 
-.footer-invite {
-  max-width: 520px;
-  padding-right: 20px;
+.site-footer .footer-invite {
+  max-width: 620px;
+  padding: 0;
 }
 
-.footer-invite p {
-  margin: 0 0 14px;
-  font-size: 17px;
-  line-height: 1.75;
+.site-footer .footer-invite p {
+  font-family: var(--serif);
+  font-size: 20px !important;
+  line-height: 1.55;
+  font-weight: 400;
+  margin: 0 0 12px;
+}
+
+.site-footer .footer-contacts {
+  display: grid !important;
+  grid-template-columns: 0.65fr 1.55fr 1.2fr;
+  gap: 0;
+  align-items: start;
+  justify-self: stretch;
+  width: 100%;
+  font-family: var(--serif);
+  font-size: 19px !important;
+  line-height: 1.85 !important;
   font-weight: 400;
 }
 
-.footer-contact-city,
-.footer-contact-communication,
-.footer-contact-email {
+.site-footer .footer-contact-city,
+.site-footer .footer-contact-communication,
+.site-footer .footer-contact-email {
   min-width: 0;
-  font-size: 16px;
-  line-height: 2;
+  font-size: inherit !important;
+  line-height: inherit !important;
 }
 
-.footer-contact-city {
-  padding-right: 18px;
+.site-footer .footer-contact-city {
+  padding: 0 15px 0 0;
 }
 
-.footer-contact-communication {
+.site-footer .footer-contact-communication {
   padding: 0 22px;
   border-left: 1px solid rgba(166, 139, 91, 0.4);
   border-right: 1px solid rgba(166, 139, 91, 0.4);
 }
 
-.footer-contact-email {
-  padding-left: 22px;
+.site-footer .footer-contact-email {
+  padding: 0 0 0 22px;
   overflow-wrap: anywhere;
 }
 
-.footer-contact-communication a,
-.footer-contact-email a {
+.site-footer .footer-contact-communication a,
+.site-footer .footer-contact-email a {
   display: block;
   width: fit-content;
   max-width: 100%;
@@ -452,60 +469,60 @@ main img {
   transition: color 0.2s ease;
 }
 
-.footer-contact-communication a:hover,
-.footer-contact-email a:hover {
-  color: #a68b5b;
+.site-footer .footer-contact-communication a:hover,
+.site-footer .footer-contact-email a:hover {
+  color: var(--gold);
 }
 
-.footer-bottom {
-  padding-top: 18px;
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  opacity: 0.65;
-}
+/* Планшеты */
 
-/* Адаптация для планшетов и телефонов */
-
-@media (max-width: 900px) {
-  .footer-main {
+@media (max-width: 1100px) {
+  .site-footer .footer-main {
     grid-template-columns: 1fr;
-    gap: 30px;
+    row-gap: 28px;
   }
 
-  .footer-invite {
-    max-width: 650px;
+  .site-footer .footer-invite {
+    max-width: 700px;
+  }
+
+  .site-footer .footer-contacts {
+    max-width: 760px;
   }
 }
+
+/* Телефоны */
 
 @media (max-width: 600px) {
   .site-footer {
-    padding-top: 38px;
+    padding-top: 34px;
+    padding-bottom: 25px;
   }
 
-  .footer-logo {
-    margin-bottom: 24px;
+  .site-footer .footer-main {
+    padding: 22px 0;
+    row-gap: 24px;
   }
 
-  .footer-main {
-    padding: 24px 0;
-    gap: 26px;
+  .site-footer .footer-invite p {
+    font-size: 18px !important;
   }
 
-  .footer-contacts {
+  .site-footer .footer-contacts {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 12px;
+    font-size: 18px !important;
   }
 
-  .footer-contact-city {
+  .site-footer .footer-contact-city,
+  .site-footer .footer-contact-communication,
+  .site-footer .footer-contact-email {
     padding: 0;
+    border: 0;
   }
+}
 
-  .footer-contact-communication {
-    padding: 0;
-    border: none;
-  }
-
-  .footer-contact-email {
-    padding: 0;
-  }
+/* Копирайт не показываем */
+.site-footer .footer-bottom {
+  display: none !important;
 }
